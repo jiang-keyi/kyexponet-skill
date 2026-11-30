@@ -30,6 +30,26 @@ demonstrated by reproducing *Benzo[a]pyrene × esophageal squamous cell carcinom
 全部由一个 `config.json` 驱动；换"暴露物 × 癌种"**无需改任何脚本**。
 Everything is driven by one `config.json`; switching exposure × cancer requires **no script edits**.
 
+## 安装为 agent skill / Install as an agent skill
+
+对支持"用户技能目录"的 agent（如豆包），把仓库放到技能根目录下即可被自动发现：
+For agents that discover skills from a user-skills directory (e.g. Doubao), place the repo under the skills root:
+
+```bash
+git clone https://github.com/jiang-keyi/exponet.git "<skills-root>/.user_skills/exponet"
+# 豆包 Windows 示例 / Doubao Windows example:
+#   %LOCALAPPDATA%\Doubao\User Data\Default\.doubao\agent_mode\workspace\.user_skills\exponet
+```
+
+或下载 Release 的 `exponet-skill.zip` 解压到同一位置（自带参考数据，可离线跑下游）。
+Or unzip the Release asset `exponet-skill.zip` to the same location (bundled reference data, offline downstream).
+
+之后直接对 agent 说"用 exponet skill 复现 / 换方向跑"即可，agent 会按 SKILL.md 自行执行。
+Then just tell the agent "use the exponet skill to reproduce / run a new direction"; it follows SKILL.md.
+
+注意 / Note: 自带 `results/` 为已复现产物兼作跳过标记；改 `config.json` 后 `run_all.sh` 因配置指纹不符会自动全重跑，同配置想重跑用 `FORCE=1`。
+Shipped `results/` double as skip-markers; changing `config.json` auto-forces a full rerun (config-fingerprint mismatch); use `FORCE=1` to rerun with the same config.
+
 ## 快速开始 / Quickstart
 
 ```bash

@@ -7,6 +7,14 @@ cd "$(dirname "$0")/.."
 PY=${PYTHON:-python3}
 mkdir -p results/figs logs
 
+# Shipped results double as skip-markers. If the user's config differs from the one that
+# produced them, force a fresh run so a new direction never silently reuses old outputs.
+EMPTY_SHA=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+if [ -f config.json ]; then CFG_SHA=$(sha256sum config.json | cut -d' ' -f1); else CFG_SHA=$EMPTY_SHA; fi
+if [ -f results/.config_sha ] && [ "$(cat results/.config_sha)" != "$CFG_SHA" ]; then
+  echo "config changed since shipped results -> FORCE rerun"; FORCE=1
+fi
+
 echo "== selftest =="
 $PY scripts/selftest.py || { echo "SELFTEST FAILED - fix environment before running"; exit 1; }
 
@@ -29,5 +37,6 @@ run results/shap_bar_paper12.csv        logs/step5_paper12.log $PY scripts/step5
 run results/sc_cluster_score_repro.csv  logs/step6.log        $PY scripts/step6_scanpy.py
 run results/docking_scores.csv          logs/step7.log        $PY scripts/step7_dock.py
 
+echo "$CFG_SHA" > results/.config_sha
 $PY scripts/provenance.py
 echo ALL_DONE

@@ -1,9 +1,11 @@
 ---
-name: exposure-disease-nettox-ml
+name: exponet
 description: 可移植复现“暴露物×疾病×机器学习组合拳”流水线（网络毒理学+转录组差异+批次校正+116组合ML+TCGA生存+CIBERSORT+SHAP+单细胞+分子对接+IHC协议）。默认方向 BaP×食管癌ESCC（Front. Immunol. 2026, DOI 10.3389/fimmu.2026.1881352）；换任意暴露物(SMILES)×癌种(GEO/TCGA)按第6节清单改配置即可复现。用户要求复现该类论文流程、或换方向重跑时使用。
 ---
 
-# 暴露物×疾病 网络毒理学-ML 流水线 Skill
+# exponet：暴露物×疾病 网络毒理学-ML 流水线 Skill
+
+安装为 agent skill：把本仓库克隆/解压到该 agent 的用户技能目录，使 `<skills根>/exponet/SKILL.md` 存在（豆包为 `.../agent_mode/workspace/.user_skills/exponet/`），agent 即自动发现；或直接对 agent 说“从 https://github.com/jiang-keyi/exponet 安装 skill 到用户技能目录”。
 
 一句话用法：解压 → `pip install -r requirements.txt` → 按第3节备数据（或跑 `scripts/fetch_data.sh`）→ `bash scripts/run_all.sh` → 读 `results/` 与 `results/figs/` → 换方向按第6节改配置。
 
