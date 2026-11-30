@@ -1,9 +1,9 @@
-# exponet
+# kyexponet-skill
 
 **暴露物 × 疾病：网络毒理学 + 机器学习 可复现流水线**
 **Exposure × Disease: a reproducible network-toxicology + machine-learning pipeline**
 
-[![selftest](https://github.com/jiang-keyi/exponet/actions/workflows/selftest.yml/badge.svg)](https://github.com/jiang-keyi/exponet/actions)
+[![selftest](https://github.com/jiang-keyi/kyexponet-skill/actions/workflows/selftest.yml/badge.svg)](https://github.com/jiang-keyi/kyexponet-skill/actions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 ---
@@ -36,16 +36,16 @@ Everything is driven by one `config.json`; switching exposure × cancer requires
 For agents that discover skills from a user-skills directory (e.g. Doubao), place the repo under the skills root:
 
 ```bash
-git clone https://github.com/jiang-keyi/exponet.git "<skills-root>/.user_skills/exponet"
+git clone https://github.com/jiang-keyi/kyexponet-skill.git "<skills-root>/.user_skills/kyexponet-skill"
 # 豆包 Windows 示例 / Doubao Windows example:
-#   %LOCALAPPDATA%\Doubao\User Data\Default\.doubao\agent_mode\workspace\.user_skills\exponet
+#   %LOCALAPPDATA%\Doubao\User Data\Default\.doubao\agent_mode\workspace\.user_skills\kyexponet-skill
 ```
 
-或下载 Release 的 `exponet-skill.zip` 解压到同一位置（自带参考数据，可离线跑下游）。
-Or unzip the Release asset `exponet-skill.zip` to the same location (bundled reference data, offline downstream).
+或下载 Release 的 `kyexponet-skill.zip` 解压到同一位置（自带参考数据，可离线跑下游）。
+Or unzip the Release asset `kyexponet-skill.zip` to the same location (bundled reference data, offline downstream).
 
-之后直接对 agent 说"用 exponet skill 复现 / 换方向跑"即可，agent 会按 SKILL.md 自行执行。
-Then just tell the agent "use the exponet skill to reproduce / run a new direction"; it follows SKILL.md.
+之后直接对 agent 说"用 kyexponet-skill skill 复现 / 换方向跑"即可，agent 会按 SKILL.md 自行执行。
+Then just tell the agent "use the kyexponet-skill skill to reproduce / run a new direction"; it follows SKILL.md.
 
 注意 / Note: 自带 `results/` 为已复现产物兼作跳过标记；改 `config.json` 后 `run_all.sh` 因配置指纹不符会自动全重跑，同配置想重跑用 `FORCE=1`。
 Shipped `results/` double as skip-markers; changing `config.json` auto-forces a full rerun (config-fingerprint mismatch); use `FORCE=1` to rerun with the same config.
@@ -56,9 +56,9 @@ Shipped `results/` double as skip-markers; changing `config.json` auto-forces a 
 If the platform has no built-in "install skill from GitHub", paste this to the other agent so it installs itself:
 
 ```text
-你是安装代理。请把 https://github.com/jiang-keyi/exponet 安装为本机可用 skill：
+你是安装代理。请把 https://github.com/jiang-keyi/kyexponet-skill 安装为本机可用 skill：
 1) 判定 skill 目录（豆包 .user_skills/；Claude Code ~/.claude/skills/；TRAE .trae/skills/；OpenClaw 其 skills 目录；未知用 ~/.agent/skills/ 并告知）。
-2) git clone 到 <skills>/exponet；无 git/网络受限则下载 Release 的 exponet-skill.zip 或 exponet-skill-lite.zip 解压到该目录。
+2) git clone 到 <skills>/kyexponet-skill；无 git/网络受限则下载 Release 的 kyexponet-skill.zip 或 kyexponet-skill-lite.zip 解压到该目录。
 3) 读 SKILL.md；pip install -r requirements.txt；python scripts/selftest.py 全 PASS。
 4) 跑流程：bash scripts/fetch_data.sh && bash scripts/run_all.sh；换方向先 cp config_template.json config.json。
 5) 报告安装路径与自检结果；不要改动仓库其它文件。
@@ -67,7 +67,7 @@ If the platform has no built-in "install skill from GitHub", paste this to the o
 ## 快速开始 / Quickstart
 
 ```bash
-git clone https://github.com/jiang-keyi/exponet.git && cd exponet
+git clone https://github.com/jiang-keyi/kyexponet-skill.git && cd kyexponet-skill
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt          # 钉版 / pinned versions
 bash scripts/fetch_data.sh               # 下载 GEO/TCGA/LM22/配体 / fetch inputs (docs/DATA.md)

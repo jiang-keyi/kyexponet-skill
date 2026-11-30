@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: "If you use this pipeline, please cite it as below."
-title: "exponet: config-driven network toxicology + ML pipeline"
+title: "kyexponet-skill: config-driven network toxicology + ML pipeline"
 type: software
 license: MIT
-repository-code: "https://github.com/jiang-keyi/exponet"
+repository-code: "https://github.com/jiang-keyi/kyexponet-skill"
 authors:
   - family-names: "Jiang"
     given-names: "Keyi"

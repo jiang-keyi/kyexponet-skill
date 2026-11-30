@@ -1,31 +1,31 @@
 ---
-name: exponet
+name: kyexponet-skill
 description: 可移植复现“暴露物×疾病×机器学习组合拳”流水线（网络毒理学+转录组差异+批次校正+116组合ML+TCGA生存+CIBERSORT+SHAP+单细胞+分子对接+IHC协议）。默认方向 BaP×食管癌ESCC（Front. Immunol. 2026, DOI 10.3389/fimmu.2026.1881352）；换任意暴露物(SMILES)×癌种(GEO/TCGA)按第6节清单改配置即可复现。用户要求复现该类论文流程、或换方向重跑时使用。
 ---
 
-# exponet：暴露物×疾病 网络毒理学-ML 流水线 Skill
+# kyexponet-skill：暴露物×疾病 网络毒理学-ML 流水线 Skill
 
-安装为 agent skill：把本仓库克隆/解压到该 agent 的用户技能目录，使 `<skills根>/exponet/SKILL.md` 存在（豆包为 `.../agent_mode/workspace/.user_skills/exponet/`），agent 即自动发现；或直接对 agent 说”从 https://github.com/jiang-keyi/exponet 安装 skill 到用户技能目录”。
+安装为 agent skill：把本仓库克隆/解压到该 agent 的用户技能目录，使 `<skills根>/kyexponet-skill/SKILL.md` 存在（豆包为 `.../agent_mode/workspace/.user_skills/kyexponet-skill/`），agent 即自动发现；或直接对 agent 说”从 https://github.com/jiang-keyi/kyexponet-skill 安装 skill 到用户技能目录”。
 
 ### 0.1 自助安装提示词（平台无内置”从 GitHub 安装”时，把下面整段复制给任意 agent）
 
 ```text
-你是安装代理。请把 https://github.com/jiang-keyi/exponet 安装为本机可用 skill，步骤：
+你是安装代理。请把 https://github.com/jiang-keyi/kyexponet-skill 安装为本机可用 skill，步骤：
 1) 判定本机 skill 目录：豆包=<workspace>/.user_skills/；Claude Code=~/.claude/skills/；TRAE=.trae/skills/；
    OpenClaw=其 skills 目录；飞书伙伴=其技能目录；未知则用 ~/.agent/skills/ 并明确告知用户该路径。
-2) git clone https://github.com/jiang-keyi/exponet.git <skills>/exponet；
-   无 git/网络受限时改下载 Release 资产 exponet-skill.zip（或轻量版 exponet-skill-lite.zip）解压到 <skills>/exponet。
-3) 读 <skills>/exponet/SKILL.md；python -m pip install -r requirements.txt；python scripts/selftest.py 须全 PASS。
+2) git clone https://github.com/jiang-keyi/kyexponet-skill.git <skills>/kyexponet-skill；
+   无 git/网络受限时改下载 Release 资产 kyexponet-skill.zip（或轻量版 kyexponet-skill-lite.zip）解压到 <skills>/kyexponet-skill。
+3) 读 <skills>/kyexponet-skill/SKILL.md；python -m pip install -r requirements.txt；python scripts/selftest.py 须全 PASS。
 4) 需跑流程时：bash scripts/fetch_data.sh && bash scripts/run_all.sh；换方向先 cp config_template.json config.json 改值。
 5) 向用户报告安装路径、自检结果与跑法；除安装外不要改动仓库文件。
 ```
 
 ```text
-You are an install agent. Install https://github.com/jiang-keyi/exponet as a local skill:
+You are an install agent. Install https://github.com/jiang-keyi/kyexponet-skill as a local skill:
 1) Detect the skills dir: Doubao=<workspace>/.user_skills/; Claude Code=~/.claude/skills/; TRAE=.trae/skills/;
    OpenClaw=its skills dir; Feishu partner=its skills dir; unknown => ~/.agent/skills/ and tell the user.
-2) git clone the repo into <skills>/exponet; if git/network unavailable, download Release asset
-   exponet-skill.zip (or exponet-skill-lite.zip) and unzip to <skills>/exponet.
+2) git clone the repo into <skills>/kyexponet-skill; if git/network unavailable, download Release asset
+   kyexponet-skill.zip (or kyexponet-skill-lite.zip) and unzip to <skills>/kyexponet-skill.
 3) Read SKILL.md; pip install -r requirements.txt; python scripts/selftest.py must all PASS.
 4) To run: bash scripts/fetch_data.sh && bash scripts/run_all.sh; for a new direction cp config_template.json config.json first.
 5) Report install path, selftest result and how to run; do not modify repo files beyond installing.
