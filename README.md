@@ -1,9 +1,9 @@
-# exposure-x-disease-nets-tox
+# exponet
 
 **暴露物 × 疾病：网络毒理学 + 机器学习 可复现流水线**
 **Exposure × Disease: a reproducible network-toxicology + machine-learning pipeline**
 
-[![selftest](https://github.com/jiang-keyi/exposure-x-disease-nets-tox/actions/workflows/selftest.yml/badge.svg)](https://github.com/jiang-keyi/exposure-x-disease-nets-tox/actions)
+[![selftest](https://github.com/jiang-keyi/exponet/actions/workflows/selftest.yml/badge.svg)](https://github.com/jiang-keyi/exponet/actions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 ---
@@ -33,7 +33,7 @@ Everything is driven by one `config.json`; switching exposure × cancer requires
 ## 快速开始 / Quickstart
 
 ```bash
-git clone https://github.com/jiang-keyi/exposure-x-disease-nets-tox.git && cd exposure-x-disease-nets-tox
+git clone https://github.com/jiang-keyi/exponet.git && cd exponet
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt          # 钉版 / pinned versions
 bash scripts/fetch_data.sh               # 下载 GEO/TCGA/LM22/配体 / fetch inputs (docs/DATA.md)
