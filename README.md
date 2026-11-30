@@ -53,9 +53,9 @@ bash scripts/fetch_data.sh && bash scripts/run_all.sh
 ```
 
 没有要对标的论文时，候选池默认 `live`（实时数据库 ∩ DEGs），核心基因由你自己的 ML 选出。
-池口径与换方向清单见 `docs/SKILL.md` §5–6。
+池口径与换方向清单见 `SKILL.md` §5–6。
 With no paper to match, the pool defaults to `live` (real-time databases ∩ DEGs); core genes are chosen by
-your own ML. Pool semantics and the switch-direction checklist: `docs/SKILL.md` §5–6.
+your own ML. Pool semantics and the switch-direction checklist: `SKILL.md` §5–6.
 
 ## 仓库结构 / Repository layout
 
@@ -87,13 +87,13 @@ regenerates them. See `docs/DATA.md`.
 
 数据库版本漂移导致活体靶点池与论文不同（并集 258 vs 479）。转录参考池
 （`data_reference/paper_candidates_transcribed.txt`）可复现论文 12 核心基因；`live` 模式报你自己的数字。
-其余已登记偏差（单细胞 8/9 类、TCGA HR 量级、PharmMapper 端点）见 `results/report.md` 与 `docs/SKILL.md` §10。
+其余已登记偏差（单细胞 8/9 类、TCGA HR 量级、PharmMapper 端点）见 `results/report.md` 与 `SKILL.md` §10。
 **方向/排序一致且数值 ±10–20% 内**即视为复现成功。
 
 Database drift makes live target pools differ from the paper (union 258 vs 479). A transcribed reference pool
 (`data_reference/paper_candidates_transcribed.txt`) reproduces the paper's 12 core genes; `live` reports your
 own numbers. Remaining documented deviations (single-cell 8/9 clusters, TCGA HR magnitude, PharmMapper
-endpoint) are in `results/report.md` and `docs/SKILL.md` §10. Direction/rank agreement within ±10–20% counts
+endpoint) are in `results/report.md` and `SKILL.md` §10. Direction/rank agreement within ±10–20% counts
 as successful reproduction.
 
 ## 许可与引用 / Licence & citation
