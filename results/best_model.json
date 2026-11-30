@@ -1,0 +1,23 @@
+{
+ "best_combo": "Stepglm[backward]+RF",
+ "AUC_train": 0.9628205128205128,
+ "core_genes": [
+  "PLAU",
+  "NEK2",
+  "CKS1B",
+  "AURKA",
+  "SORT1",
+  "AURKB",
+  "KIF4A",
+  "CDK1",
+  "MMP2",
+  "INHBA",
+  "MMP3",
+  "MAOB",
+  "SLC2A1",
+  "RAD51",
+  "CDK4",
+  "DBF4",
+  "MMP13"
+ ]
+}

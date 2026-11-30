@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this pipeline, please cite it as below."
+title: "exposure-x-disease-nets-tox: config-driven network toxicology + ML pipeline"
+type: software
+license: MIT
+repository-code: "https://github.com/jiang-keyi/exposure-x-disease-nets-tox"
+authors:
+  - family-names: "Jiang"
+    given-names: "Keyi"
+keywords:
+  - network toxicology
+  - machine learning
+  - transcriptomics
+  - single-cell
+  - molecular docking
+  - reproducibility
+references:
+  - type: article
+    title: "Benzo[a]pyrene and esophageal squamous cell carcinoma (reproduced study)"
+    doi: "10.3389/fimmu.2026.1881352"
+    journal: "Frontiers in Immunology"
+    year: 2026

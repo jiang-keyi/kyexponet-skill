@@ -1,0 +1,127 @@
+{
+ "GSE157804": {
+  "platform": "GPL20115",
+  "shape": [
+   75217,
+   10
+  ],
+  "groups": {
+   "tumor": 5,
+   "normal": 5
+  },
+  "id_example": [
+   "(+)E1A_r60_1",
+   "(+)E1A_r60_3",
+   "(+)E1A_r60_a104"
+  ],
+  "value_range": [
+   1.958352761,
+   17.01226676
+  ],
+  "median": 6.195214987
+ },
+ "GSE161533": {
+  "platform": "GPL570",
+  "shape": [
+   54675,
+   84
+  ],
+  "groups": {
+   "tumor": 56,
+   "normal": 28
+  },
+  "id_example": [
+   "1007_s_at",
+   "1053_at",
+   "117_at"
+  ],
+  "value_range": [
+   1.6771,
+   14093.1601
+  ],
+  "median": 19.6479
+ },
+ "GSE20347": {
+  "platform": "GPL571",
+  "shape": [
+   22277,
+   34
+  ],
+  "groups": {
+   "normal": 17,
+   "tumor": 17
+  },
+  "id_example": [
+   "1007_s_at",
+   "1053_at",
+   "117_at"
+  ],
+  "value_range": [
+   2.96029221,
+   14.56887608
+  ],
+  "median": 6.06221823
+ },
+ "GSE23400": {
+  "platform": "GPL96",
+  "shape": [
+   22283,
+   106
+  ],
+  "groups": {
+   "normal": 53,
+   "tumor": 53
+  },
+  "id_example": [
+   "1007_s_at",
+   "1053_at",
+   "117_at"
+  ],
+  "value_range": [
+   3.9958923,
+   14.78251708
+  ],
+  "median": 6.896833095
+ },
+ "GSE38129": {
+  "platform": "GPL571",
+  "shape": [
+   22277,
+   60
+  ],
+  "groups": {
+   "normal": 30,
+   "tumor": 30
+  },
+  "id_example": [
+   "1007_s_at",
+   "1053_at",
+   "117_at"
+  ],
+  "value_range": [
+   2.64028763,
+   14.77731056
+  ],
+  "median": 6.149811325
+ },
+ "GSE26886": {
+  "platform": "GPL570",
+  "shape": [
+   54675,
+   69
+  ],
+  "groups": {
+   "tumor": 69
+  },
+  "id_example": [
+   "1007_s_at",
+   "1053_at",
+   "117_at"
+  ],
+  "value_range": [
+   -12.223917,
+   14.076228
+  ],
+  "median": 0.0
+ }
+}

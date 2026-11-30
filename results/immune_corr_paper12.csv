@@ -1,0 +1,23 @@
+cell,spearman_r
+B cells naive,-0.21023078243395346
+B cells memory,-0.20072673094385984
+Plasma cells,-0.11873413984408057
+T cells CD8,-0.2566913319687854
+T cells CD4 naive,0.20640483541816368
+T cells CD4 memory resting,-0.15064746710867088
+T cells CD4 memory activated,0.1669435551424168
+T cells follicular helper,-0.09962287006222259
+T cells regulatory (Tregs),-0.10224572032538547
+T cells gamma delta,0.06644804409840104
+NK cells resting,0.025330920768575727
+NK cells activated,0.05821153946897986
+Monocytes,-0.33152285923576164
+Macrophages M0,0.47851401445807457
+Macrophages M1,0.15089725540326357
+Macrophages M2,0.11894838358233896
+Dendritic cells resting,-0.059288700920671615
+Dendritic cells activated,-0.00582878941234854
+Mast cells resting,-0.23018770360707821
+Mast cells activated,0.10568575367577862
+Eosinophils,0.01921479198566709
+Neutrophils,0.04647244794357194

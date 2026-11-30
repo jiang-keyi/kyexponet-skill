@@ -1,0 +1,12 @@
+{
+  "PropertyTable": {
+    "Properties": [
+      {
+        "CID": 2336,
+        "MolecularFormula": "C20H12",
+        "ConnectivitySMILES": "C1=CC=C2C3=C4C(=CC2=C1)C=CC5=C4C(=CC=C5)C=C3",
+        "IUPACName": "benzo[a]pyrene"
+      }
+    ]
+  }
+}

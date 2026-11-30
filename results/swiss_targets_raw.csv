@@ -1,0 +1,201 @@
+target,gene,uniprot,chembl,class,probability,actives
+Amine oxidase [flavin-containing] A,MAOA,P21397,CHEMBL1951,Oxidoreductase,1.0,"34 / 
+1  &nbsp"
+Cytochrome P450 1A2,CYP1A2,P05177,CHEMBL3356,Cytochrome P450,1.0,"4 / 
+2  &nbsp"
+Hypoxanthine-guanine phosphoribosyltransferase,HPRT1,P00492,CHEMBL2360,Transferase,0.9896059269987932,"3 / 
+3  &nbsp"
+Cytochrome P450 1B1,CYP1B1,Q16678,CHEMBL4878,Cytochrome P450,0.9708774577268752,"9 / 
+3  &nbsp"
+Ribosyldihydronicotinamide dehydrogenase [quinone],NQO2,P16083,CHEMBL3959,Oxidoreductase,0.0198317163510837,"5 / 
+1  &nbsp"
+"Indoleamine 2,3-dioxygenase 1",IDO1,P14902,CHEMBL4685,Oxidoreductase,0.0117134982532711,"19 / 
+1  &nbsp"
+Acetylcholinesterase,ACHE,P22303,CHEMBL220,Hydrolase,0.0043111281313909,"19 / 
+4  &nbsp"
+Tyrosine-protein phosphatase non-receptor type 22,PTPN22,Q9Y2R2,CHEMBL2889,Phosphatase,0.0039363821134009,"0 / 
+1  &nbsp"
+Carbonic anhydrase 2,CA2,P00918,CHEMBL205,Lyase,0.0035860885679769,"19 / 
+5  &nbsp"
+Carbonic anhydrase 9,CA9,Q16790,CHEMBL3594,Lyase,0.0030479991920849,"6 / 
+1  &nbsp"
+Carbonic anhydrase 12,CA12,O43570,CHEMBL3242,Lyase,0.0030479991920849,"7 / 
+4  &nbsp"
+Monoglyceride lipase,MGLL,Q99685,CHEMBL4191,Hydrolase,0.0028608049950696,"2 / 
+0  &nbsp"
+Carbonic anhydrase 4,CA4,P22748,CHEMBL3729,Lyase,0.0027796410097564,"1 / 
+1  &nbsp"
+"NAD-dependent protein deacylase sirtuin-5, mitochondrial",SIRT5,Q9NXA8,CHEMBL2163183,Eraser,0.0023566765710013,"0 / 
+1  &nbsp"
+Serine protease hepsin,HPN,P05981,CHEMBL2079849,Protease,0.0023566765710013,"0 / 
+1  &nbsp"
+Carbonic anhydrase 3,CA3,P07451,CHEMBL2885,Lyase,0.0021776588838764,"0 / 
+2  &nbsp"
+Prostaglandin G/H synthase 2,PTGS2,P35354,CHEMBL230,Oxidoreductase,0.0021229268138586,"93 / 
+0  &nbsp"
+Amyloid-beta precursor protein,APP,P05067,CHEMBL2487,Membrane receptor,0.0019358575948678,"4 / 
+0  &nbsp"
+Sodium-dependent dopamine transporter,SLC6A3,Q01959,CHEMBL238,Electrochemical transporter,0.0017942215653013,"25 / 
+0  &nbsp"
+5-hydroxytryptamine receptor 6,HTR6,P50406,CHEMBL3371,Family A G protein-coupled receptor,0.0017942215653013,"22 / 
+0  &nbsp"
+5-hydroxytryptamine receptor 2B,HTR2B,P41595,CHEMBL1833,Family A G protein-coupled receptor,0.0017942215653013,"2 / 
+0  &nbsp"
+Sodium-dependent serotonin transporter,SLC6A4,P31645,CHEMBL228,Electrochemical transporter,0.0017942215653013,"4 / 
+0  &nbsp"
+"Acetyl-CoA acetyltransferase, mitochondrial",ACAT1,P24752,CHEMBL2616,Transferase,0.0017942215653013,"1 / 
+0  &nbsp"
+Sodium-dependent noradrenaline transporter,SLC6A2,P23975,CHEMBL222,Electrochemical transporter,0.0017942215653013,"5 / 
+0  &nbsp"
+Adenosine receptor A3,ADORA3,P0DMS8,CHEMBL256,Family A G protein-coupled receptor,0.0017942215653013,"13 / 
+0  &nbsp"
+Alpha-2A adrenergic receptor,ADRA2A,P08913,CHEMBL1867,Family A G protein-coupled receptor,0.0017942215653013,"3 / 
+0  &nbsp"
+Aryl hydrocarbon receptor,AHR,P35869,CHEMBL3201,Transcription factor,0.0017461847842598,"20 / 
+0  &nbsp"
+Nuclear factor erythroid 2-related factor 2,NFE2L2,Q16236,CHEMBL1075094,Transcription factor,0.0016272127895737,"67 / 
+0  &nbsp"
+NAD(P)H dehydrogenase [quinone] 1,NQO1,P15559,CHEMBL3623,Oxidoreductase,0.0015580579104892,"2 / 
+0  &nbsp"
+Sex hormone-binding globulin,SHBG,P04278,CHEMBL3305,Secreted protein,0.001491837651353,"1 / 
+0  &nbsp"
+"Fructose-1,6-bisphosphatase 1",FBP1,P09467,CHEMBL3975,Phosphatase,0.0013603032819434,"19 / 
+0  &nbsp"
+DNA repair nuclease/redox regulator APEX1,APEX1,P27695,CHEMBL5619,Enzyme,0.0013383239229873,"1 / 
+0  &nbsp"
+GABA-A receptor; alpha-3/beta-3/gamma-2,N/A,P18507&P28472&P34903,CHEMBL2094120,Ligand-gated ion channel,0.001331076568761,"14 / 
+0  &nbsp"
+GABA-A receptor; alpha-5/beta-3/gamma-2,N/A,P18507&P28472&P31644,CHEMBL2094122,Ligand-gated ion channel,0.001331076568761,"14 / 
+0  &nbsp"
+GABA-A receptor; alpha-1/beta-3/gamma-2,N/A,P14867&P18507&P28472,CHEMBL2094121,Ligand-gated ion channel,0.001331076568761,"12 / 
+0  &nbsp"
+"Carbonic anhydrase 5B, mitochondrial",CA5B,Q9Y2D0,CHEMBL3969,Lyase,0.0013101941360054,"0 / 
+2  &nbsp"
+Glutaminyl-peptide cyclotransferase,QPCT,Q16769,CHEMBL4508,Aminoacyltransferase,0.0013101941360054,"0 / 
+1  &nbsp"
+Receptor-interacting serine/threonine-protein kinase 1,RIPK1,Q13546,CHEMBL5464,Kinase,0.0013024769853388,"20 / 
+0  &nbsp"
+"cGMP-dependent 3',5'-cyclic phosphodiesterase",PDE2A,O00408,CHEMBL2652,Phosphodiesterase,0.0013024769853388,"22 / 
+0  &nbsp"
+Cytochrome P450 2A6,CYP2A6,P11509,CHEMBL5282,Cytochrome P450,0.0012814307668444,"16 / 
+0  &nbsp"
+Amine oxidase [flavin-containing] B,MAOB,P27338,CHEMBL2039,Oxidoreductase,0.0012607241966971,"47 / 
+0  &nbsp"
+Cannabinoid receptor 1,CNR1,P21554,CHEMBL218,Family A G protein-coupled receptor,0.001247105806479,"32 / 
+0  &nbsp"
+Epoxide hydrolase 1,EPHX1,P07099,CHEMBL1968,Protease,0.0011126877472145,"1 / 
+0  &nbsp"
+Apelin receptor,APLNR,P35414,CHEMBL1628481,Family A G protein-coupled receptor,0.0010947048975825,"4 / 
+0  &nbsp"
+Intermediate conductance calcium-activated potassium channel protein 4,KCNN4,O15554,CHEMBL4305,Voltage-gated ion channel,0.0010887753621834,"12 / 
+0  &nbsp"
+Cholinesterase,BCHE,P06276,CHEMBL1914,Hydrolase,0.0010538658600462,"8 / 
+0  &nbsp"
+Carbonic anhydrase 1,CA1,P00915,CHEMBL261,Lyase,0.0009452900410407,"20 / 
+1  &nbsp"
+Beta-secretase 1,BACE1,P56817,CHEMBL4822,Protease,0.0009200462325126,"1 / 
+0  &nbsp"
+Aromatase,CYP19A1,P11511,CHEMBL1978,Cytochrome P450,0.0009051739627935,"166 / 
+0  &nbsp"
+C-C chemokine receptor type 2,CCR2,P41597,CHEMBL4015,Family A G protein-coupled receptor,0.0009002701079498,"2 / 
+0  &nbsp"
+Alpha-2C adrenergic receptor,ADRA2C,P18825,CHEMBL1916,Family A G protein-coupled receptor,0.0009002701079498,"2 / 
+0  &nbsp"
+Glucocorticoid receptor,NR3C1,P04150,CHEMBL2034,Nuclear receptor,0.0009002701079498,"16 / 
+0  &nbsp"
+Tyrosine-protein phosphatase non-receptor type 1,PTPN1,P18031,CHEMBL335,Phosphatase,0.0008857172299143,"6 / 
+0  &nbsp"
+Palmitoleoyl-protein carboxylesterase NOTUM,NOTUM,Q6P988,CHEMBL3714531,Hydrolase,0.0008526680267432,"16 / 
+0  &nbsp"
+"Carbonic anhydrase 5A, mitochondrial",CA5A,P35218,CHEMBL4789,Lyase,0.0008432971029532,"0 / 
+1  &nbsp"
+Peroxisome proliferator-activated receptor alpha,PPARA,Q07869,CHEMBL239,Nuclear receptor,0.0008343389675338,"2 / 
+0  &nbsp"
+Cannabinoid receptor 2,CNR2,P34972,CHEMBL253,Family A G protein-coupled receptor,0.0008343389675338,"48 / 
+0  &nbsp"
+Neutrophil collagenase,MMP8,P22894,CHEMBL4588,Protease,0.0008342614850593,"2 / 
+1  &nbsp"
+Androgen receptor,AR,P10275,CHEMBL1871,Nuclear receptor,0.0008208509916098,"2 / 
+0  &nbsp"
+Mitochondrial 2-oxodicarboxylate carrier,SLC25A21,Q9BQT8,CHEMBL4680040,Unclassified protein,0.0008119802652907,"1 / 
+0  &nbsp"
+Cathepsin B,CTSB,P07858,CHEMBL4072,Protease,0.0008119802652907,"3 / 
+0  &nbsp"
+Procathepsin L,CTSL,P07711,CHEMBL3837,Protease,0.0008119802652907,"2 / 
+0  &nbsp"
+Transient receptor potential cation channel subfamily A member 1,TRPA1,O75762,CHEMBL6007,Voltage-gated ion channel,0.0008119802652907,"19 / 
+0  &nbsp"
+Telomerase reverse transcriptase,TERT,O14746,CHEMBL2916,Transferase,0.0008119802652907,"2 / 
+0  &nbsp"
+P2X purinoceptor 7,P2RX7,Q99572,CHEMBL4805,Ligand-gated ion channel,0.0008032053255762,"10 / 
+0  &nbsp"
+Transcription factor p65,RELA,Q04206,CHEMBL5533,Transcription factor,0.0008032053255762,"2 / 
+0  &nbsp"
+Macrophage migration inhibitory factor,MIF,P14174,CHEMBL2085,Enzyme,0.0007945251398139,"13 / 
+0  &nbsp"
+Cyclin-C/Cyclin-dependent kinase 19,N/A,Q9BWU1&P24863,CHEMBL3883323,Kinase,0.0007902202599985,"1 / 
+0  &nbsp"
+CDK8/Cyclin C,N/A,P49336&P24863,CHEMBL3038474,Kinase,0.0007902202599985,"2 / 
+0  &nbsp"
+Cyclin-dependent kinase 8,CDK8,P49336,CHEMBL5719,Kinase,0.0007902202599985,"1 / 
+0  &nbsp"
+Prostaglandin G/H synthase 1,PTGS1,P23219,CHEMBL221,Oxidoreductase,0.0007859386864483,"25 / 
+0  &nbsp"
+P2Y purinoceptor 6,P2RY6,Q15077,CHEMBL4714,Family A G protein-coupled receptor,0.0007774449549027,"1 / 
+0  &nbsp"
+Matrix metalloproteinase-9,MMP9,P14780,CHEMBL321,Protease,0.0007483632314818,"3 / 
+1  &nbsp"
+72 kDa type IV collagenase,MMP2,P08253,CHEMBL333,Protease,0.0007483632314818,"2 / 
+1  &nbsp"
+Estrogen receptor beta,ESR2,Q92731,CHEMBL242,Nuclear receptor,0.0007363325081283,"5 / 
+0  &nbsp"
+Estrogen receptor,ESR1,P03372,CHEMBL206,Nuclear receptor,0.0007363325081283,"4 / 
+0  &nbsp"
+"Sulfide:quinone oxidoreductase, mitochondrial",SQOR,Q9Y6N5,CHEMBL4523512,Oxidoreductase,0.0007244277620296,"1 / 
+0  &nbsp"
+D(4) dopamine receptor,DRD4,P21917,CHEMBL219,Family A G protein-coupled receptor,0.0007205024085242,"15 / 
+0  &nbsp"
+N-acylethanolamine-hydrolyzing acid amidase,NAAA,Q02083,CHEMBL4349,Hydrolase,0.0007165983095196,"5 / 
+0  &nbsp"
+Rap guanine nucleotide exchange factor 4,RAPGEF4,Q8WZA2,CHEMBL2029198,Unclassified protein,0.0007050123933928,"12 / 
+0  &nbsp"
+"3',5'-cyclic-AMP phosphodiesterase 4B",PDE4B,Q07343,CHEMBL275,Phosphodiesterase,0.0007011921693581,"3 / 
+0  &nbsp"
+Potassium voltage-gated channel subfamily A member 3,KCNA3,P22001,CHEMBL4633,Voltage-gated ion channel,0.0006973926313805,"1 / 
+0  &nbsp"
+Thioredoxin,TXN,P10599,CHEMBL2010624,Oxidoreductase,0.000682399111942,"1 / 
+0  &nbsp"
+Epidermal growth factor receptor,EGFR,P00533,CHEMBL203,Kinase,0.0006823357300152,"5 / 
+1  &nbsp"
+Histone acetyltransferase p300,EP300,Q09472,CHEMBL3784,Writer,0.0006787013384192,"1 / 
+0  &nbsp"
+Corticotropin-releasing factor receptor 1,CRHR1,P34998,CHEMBL1800,Family B G protein-coupled receptor,0.000675023588798,"6 / 
+0  &nbsp"
+Tyrosine-protein kinase Fyn,FYN,P06241,CHEMBL1841,Kinase,0.0006749608914546,"3 / 
+1  &nbsp"
+Broad substrate specificity ATP-binding cassette transporter ABCG2,ABCG2,Q9UNQ0,CHEMBL5393,Primary active transporter,0.0006677277287025,"3 / 
+0  &nbsp"
+Prolyl hydroxylase EGLN2,EGLN2,Q96KS0,CHEMBL3028,Oxidoreductase,0.0006677277287025,"35 / 
+0  &nbsp"
+Leucine-rich repeat serine/threonine-protein kinase 2,LRRK2,Q5S007,CHEMBL1075104,Kinase,0.0006677277287025,"12 / 
+0  &nbsp"
+"cAMP and cAMP-inhibited cGMP 3',5'-cyclic phosphodiesterase 10A",PDE10A,Q9Y233,CHEMBL4409,Phosphodiesterase,0.0006605106723599,"42 / 
+0  &nbsp"
+Histone deacetylase 6,HDAC6,Q9UBN7,CHEMBL1865,Eraser,0.0006605106723599,"5 / 
+0  &nbsp"
+Metabotropic glutamate receptor 5,GRM5,P41594,CHEMBL3227,Family C G protein-coupled receptor,0.0006605106723599,"23 / 
+0  &nbsp"
+Polyunsaturated fatty acid lipoxygenase ALOX15B,ALOX15B,O15296,CHEMBL2457,Oxidoreductase,0.0006605106723599,"2 / 
+0  &nbsp"
+Proteasome Macropain subunit MB1,PSMB5,P28074,CHEMBL4662,Protease,0.0006569314295965,"5 / 
+0  &nbsp"
+ALK tyrosine kinase receptor,ALK,Q9UM73,CHEMBL4247,Kinase,0.0006428072419422,"2 / 
+0  &nbsp"
+Muscleblind-like protein 1,MBNL1,Q9NR56,CHEMBL1293317,Unclassified protein,0.0006428072419422,"1 / 
+0  &nbsp"
+Galanin receptor type 1,GALR1,P47211,CHEMBL4894,Family A G protein-coupled receptor,0.0006428072419422,"21 / 
+0  &nbsp"
+Adenosine receptor A1,ADORA1,P30542,CHEMBL226,Family A G protein-coupled receptor,0.0006428072419422,"14 / 
+0  &nbsp"
+Adenosine receptor A2a,ADORA2A,P29274,CHEMBL251,Family A G protein-coupled receptor,0.0006428072419422,"15 / 
+0  &nbsp"

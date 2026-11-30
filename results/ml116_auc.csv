@@ -1,0 +1,117 @@
+combo,selector,classifier,AUC_train,AUC_GSE23400,AUC_GSE38129,AUC_GSE26886,error,AUC_mean_ext
+Lasso,Lasso,-,0.94,0.9159843360626556,0.9644444444444444,,,0.94021439025355
+Ridge,Ridge,-,0.9492307692307692,0.9742257030971878,0.9622222222222223,,,0.9682239626597051
+glmBoost,glmBoost,-,0.961025641025641,0.9268422926308295,0.962,,,0.9444211463154147
+GBM,GBM,-,0.8274358974358975,0.8397294410822358,0.874111111111111,,,0.8569202760966734
+RF,RF,-,0.9482051282051281,0.981559273762905,0.9678888888888888,,,0.9747240813258968
+XGBoost,XGBoost,-,0.9173076923076924,0.911320754716981,0.9492222222222223,,,0.9302714884696017
+SVM,SVM,-,0.9305128205128205,0.9224635101459594,0.9626666666666667,,,0.942565088406313
+LDA,LDA,-,0.8584615384615385,0.3546101815592738,0.6734444444444445,,,0.5140273130018591
+NaiveBayes,NaiveBayes,-,0.8857692307692308,0.5,0.85,,,0.675
+plsRglm,plsRglm,-,0.9148717948717948,0.9341402634389462,0.9493333333333333,,,0.9417367983861398
+Enet[alpha=0.1],Enet[alpha=0.1],-,,,,,could not convert string to float: '0.1]',
+Enet[alpha=0.2],Enet[alpha=0.2],-,,,,,could not convert string to float: '0.2]',
+Enet[alpha=0.3],Enet[alpha=0.3],-,,,,,could not convert string to float: '0.3]',
+Enet[alpha=0.4],Enet[alpha=0.4],-,,,,,could not convert string to float: '0.4]',
+Enet[alpha=0.5],Enet[alpha=0.5],-,,,,,could not convert string to float: '0.5]',
+Enet[alpha=0.6],Enet[alpha=0.6],-,,,,,could not convert string to float: '0.6]',
+Enet[alpha=0.7],Enet[alpha=0.7],-,,,,,could not convert string to float: '0.7]',
+Enet[alpha=0.8],Enet[alpha=0.8],-,,,,,could not convert string to float: '0.8]',
+Enet[alpha=0.9],Enet[alpha=0.9],-,,,,,could not convert string to float: '0.9]',
+Stepglm[both],Stepglm[both],-,0.9338461538461538,0.9787112851548594,0.961111111111111,,,0.9699111981329852
+Stepglm[backward],Stepglm[backward],-,0.9528205128205128,0.984620861516554,0.9640000000000001,,,0.9743104307582771
+Stepglm[forward],Stepglm[forward],-,0.9338461538461539,0.9793520825916697,0.961111111111111,,,0.9702315968513904
+Lasso+RF,Lasso,RF,0.9552564102564102,0.9773584905660379,0.9648888888888889,,,0.9711236897274633
+Lasso+GBM,Lasso,GBM,0.8811538461538462,0.7896760412958349,0.9462222222222222,,,0.8679491317590285
+Lasso+LDA,Lasso,LDA,0.9056410256410257,0.6059095763616946,0.8440000000000001,,,0.7249547881808474
+Lasso+Ridge,Lasso,Ridge,0.9456410256410257,0.9705945176219295,0.9626666666666667,,,0.9666305921442981
+Lasso+NaiveBayes,Lasso,NaiveBayes,0.9005128205128206,0.5018867924528302,0.8758888888888888,,,0.6888878406708595
+Lasso+glmBoost,Lasso,glmBoost,0.9553846153846154,0.915129939480242,0.9594444444444445,,,0.9372871919623433
+RF+GBM,RF,GBM,0.9553846153846154,0.8695265218939123,0.9335555555555557,,,0.901541038724734
+RF+LDA,RF,LDA,0.92,0.9789248843004629,0.9613333333333334,,,0.9701291088168982
+RF+Ridge,RF,Ridge,0.9371794871794873,0.983624065503738,0.9622222222222222,,,0.9729231438629802
+RF+NaiveBayes,RF,NaiveBayes,0.9230769230769231,0.9003559985760058,0.9602222222222224,,,0.9302891103991141
+RF+glmBoost,RF,glmBoost,0.9420512820512821,0.9343182627269491,0.9671111111111111,,,0.9507146869190302
+glmBoost+RF,glmBoost,RF,0.9488461538461538,0.9166963332146671,0.9685555555555556,,,0.9426259443851114
+glmBoost+GBM,glmBoost,GBM,0.9412820512820512,0.8452118191527234,0.9361111111111111,,,0.8906614651319172
+glmBoost+LDA,glmBoost,LDA,0.9271794871794872,0.9783552865788538,0.9635555555555555,,,0.9709554210672047
+glmBoost+Ridge,glmBoost,Ridge,0.9464102564102563,0.9874688501245996,0.966,,,0.9767344250622998
+glmBoost+NaiveBayes,glmBoost,NaiveBayes,0.9135897435897435,0.8594873620505517,0.9444444444444444,,,0.901965903247498
+GBM+RF,GBM,RF,0.9503846153846154,0.9128515485938056,0.9543333333333333,,,0.9335924409635694
+GBM+GBM,GBM,GBM,0.8164102564102563,0.7781060875756497,0.8788888888888888,,,0.8284974882322693
+GBM+LDA,GBM,LDA,0.9356410256410257,0.9784264862940549,0.9622222222222223,,,0.9703243542581386
+GBM+Ridge,GBM,Ridge,0.9592307692307693,0.9828408686365254,0.9646666666666667,,,0.973753767651596
+GBM+NaiveBayes,GBM,NaiveBayes,0.9225641025641025,0.841936632253471,0.9576666666666667,,,0.8998016494600689
+GBM+glmBoost,GBM,glmBoost,0.9466666666666667,0.9337842648629404,0.9417777777777777,,,0.937781021320359
+Enet[alpha=0.1]+RF,Enet[alpha=0.1],RF,,,,,could not convert string to float: '0.1]',
+Enet[alpha=0.1]+GBM,Enet[alpha=0.1],GBM,,,,,could not convert string to float: '0.1]',
+Enet[alpha=0.1]+LDA,Enet[alpha=0.1],LDA,,,,,could not convert string to float: '0.1]',
+Enet[alpha=0.1]+Ridge,Enet[alpha=0.1],Ridge,,,,,could not convert string to float: '0.1]',
+Enet[alpha=0.1]+NaiveBayes,Enet[alpha=0.1],NaiveBayes,,,,,could not convert string to float: '0.1]',
+Enet[alpha=0.1]+glmBoost,Enet[alpha=0.1],glmBoost,,,,,could not convert string to float: '0.1]',
+Enet[alpha=0.2]+RF,Enet[alpha=0.2],RF,,,,,could not convert string to float: '0.2]',
+Enet[alpha=0.2]+GBM,Enet[alpha=0.2],GBM,,,,,could not convert string to float: '0.2]',
+Enet[alpha=0.2]+LDA,Enet[alpha=0.2],LDA,,,,,could not convert string to float: '0.2]',
+Enet[alpha=0.2]+Ridge,Enet[alpha=0.2],Ridge,,,,,could not convert string to float: '0.2]',
+Enet[alpha=0.2]+NaiveBayes,Enet[alpha=0.2],NaiveBayes,,,,,could not convert string to float: '0.2]',
+Enet[alpha=0.2]+glmBoost,Enet[alpha=0.2],glmBoost,,,,,could not convert string to float: '0.2]',
+Enet[alpha=0.3]+RF,Enet[alpha=0.3],RF,,,,,could not convert string to float: '0.3]',
+Enet[alpha=0.3]+GBM,Enet[alpha=0.3],GBM,,,,,could not convert string to float: '0.3]',
+Enet[alpha=0.3]+LDA,Enet[alpha=0.3],LDA,,,,,could not convert string to float: '0.3]',
+Enet[alpha=0.3]+Ridge,Enet[alpha=0.3],Ridge,,,,,could not convert string to float: '0.3]',
+Enet[alpha=0.3]+NaiveBayes,Enet[alpha=0.3],NaiveBayes,,,,,could not convert string to float: '0.3]',
+Enet[alpha=0.3]+glmBoost,Enet[alpha=0.3],glmBoost,,,,,could not convert string to float: '0.3]',
+Enet[alpha=0.4]+RF,Enet[alpha=0.4],RF,,,,,could not convert string to float: '0.4]',
+Enet[alpha=0.4]+GBM,Enet[alpha=0.4],GBM,,,,,could not convert string to float: '0.4]',
+Enet[alpha=0.4]+LDA,Enet[alpha=0.4],LDA,,,,,could not convert string to float: '0.4]',
+Enet[alpha=0.4]+Ridge,Enet[alpha=0.4],Ridge,,,,,could not convert string to float: '0.4]',
+Enet[alpha=0.4]+NaiveBayes,Enet[alpha=0.4],NaiveBayes,,,,,could not convert string to float: '0.4]',
+Enet[alpha=0.4]+glmBoost,Enet[alpha=0.4],glmBoost,,,,,could not convert string to float: '0.4]',
+Enet[alpha=0.5]+RF,Enet[alpha=0.5],RF,,,,,could not convert string to float: '0.5]',
+Enet[alpha=0.5]+GBM,Enet[alpha=0.5],GBM,,,,,could not convert string to float: '0.5]',
+Enet[alpha=0.5]+LDA,Enet[alpha=0.5],LDA,,,,,could not convert string to float: '0.5]',
+Enet[alpha=0.5]+Ridge,Enet[alpha=0.5],Ridge,,,,,could not convert string to float: '0.5]',
+Enet[alpha=0.5]+NaiveBayes,Enet[alpha=0.5],NaiveBayes,,,,,could not convert string to float: '0.5]',
+Enet[alpha=0.5]+glmBoost,Enet[alpha=0.5],glmBoost,,,,,could not convert string to float: '0.5]',
+Enet[alpha=0.6]+RF,Enet[alpha=0.6],RF,,,,,could not convert string to float: '0.6]',
+Enet[alpha=0.6]+GBM,Enet[alpha=0.6],GBM,,,,,could not convert string to float: '0.6]',
+Enet[alpha=0.6]+LDA,Enet[alpha=0.6],LDA,,,,,could not convert string to float: '0.6]',
+Enet[alpha=0.6]+Ridge,Enet[alpha=0.6],Ridge,,,,,could not convert string to float: '0.6]',
+Enet[alpha=0.6]+NaiveBayes,Enet[alpha=0.6],NaiveBayes,,,,,could not convert string to float: '0.6]',
+Enet[alpha=0.6]+glmBoost,Enet[alpha=0.6],glmBoost,,,,,could not convert string to float: '0.6]',
+Enet[alpha=0.7]+RF,Enet[alpha=0.7],RF,,,,,could not convert string to float: '0.7]',
+Enet[alpha=0.7]+GBM,Enet[alpha=0.7],GBM,,,,,could not convert string to float: '0.7]',
+Enet[alpha=0.7]+LDA,Enet[alpha=0.7],LDA,,,,,could not convert string to float: '0.7]',
+Enet[alpha=0.7]+Ridge,Enet[alpha=0.7],Ridge,,,,,could not convert string to float: '0.7]',
+Enet[alpha=0.7]+NaiveBayes,Enet[alpha=0.7],NaiveBayes,,,,,could not convert string to float: '0.7]',
+Enet[alpha=0.7]+glmBoost,Enet[alpha=0.7],glmBoost,,,,,could not convert string to float: '0.7]',
+Enet[alpha=0.8]+RF,Enet[alpha=0.8],RF,,,,,could not convert string to float: '0.8]',
+Enet[alpha=0.8]+GBM,Enet[alpha=0.8],GBM,,,,,could not convert string to float: '0.8]',
+Enet[alpha=0.8]+LDA,Enet[alpha=0.8],LDA,,,,,could not convert string to float: '0.8]',
+Enet[alpha=0.8]+Ridge,Enet[alpha=0.8],Ridge,,,,,could not convert string to float: '0.8]',
+Enet[alpha=0.8]+NaiveBayes,Enet[alpha=0.8],NaiveBayes,,,,,could not convert string to float: '0.8]',
+Enet[alpha=0.8]+glmBoost,Enet[alpha=0.8],glmBoost,,,,,could not convert string to float: '0.8]',
+Enet[alpha=0.9]+RF,Enet[alpha=0.9],RF,,,,,could not convert string to float: '0.9]',
+Enet[alpha=0.9]+GBM,Enet[alpha=0.9],GBM,,,,,could not convert string to float: '0.9]',
+Enet[alpha=0.9]+LDA,Enet[alpha=0.9],LDA,,,,,could not convert string to float: '0.9]',
+Enet[alpha=0.9]+Ridge,Enet[alpha=0.9],Ridge,,,,,could not convert string to float: '0.9]',
+Enet[alpha=0.9]+NaiveBayes,Enet[alpha=0.9],NaiveBayes,,,,,could not convert string to float: '0.9]',
+Enet[alpha=0.9]+glmBoost,Enet[alpha=0.9],glmBoost,,,,,could not convert string to float: '0.9]',
+Stepglm[both]+RF,Stepglm[both],RF,0.9302564102564103,0.9446422214311143,0.9686666666666668,,,0.9566544440488906
+Stepglm[both]+GBM,Stepglm[both],GBM,0.9258974358974359,0.8752936988252047,0.9537777777777778,,,0.9145357383014913
+Stepglm[both]+LDA,Stepglm[both],LDA,0.8997435897435898,0.9263794944820221,0.9428888888888889,,,0.9346341916854555
+Stepglm[both]+Ridge,Stepglm[both],Ridge,0.9338461538461538,0.9787112851548594,0.961111111111111,,,0.9699111981329852
+Stepglm[both]+NaiveBayes,Stepglm[both],NaiveBayes,0.8823076923076923,0.6641509433962265,0.9495555555555557,,,0.8068532494758911
+Stepglm[both]+glmBoost,Stepglm[both],glmBoost,0.9347435897435898,0.8862584549661803,0.9542222222222223,,,0.9202403385942013
+Stepglm[backward]+RF,Stepglm[backward],RF,0.9628205128205128,0.9582769668921325,0.9573333333333334,,,0.9578051501127329
+Stepglm[backward]+GBM,Stepglm[backward],GBM,0.9407692307692309,0.8847276610893555,0.9066666666666666,,,0.8956971638780111
+Stepglm[backward]+LDA,Stepglm[backward],LDA,0.9328205128205128,0.9644001423994304,0.9553333333333333,,,0.9598667378663819
+Stepglm[backward]+Ridge,Stepglm[backward],Ridge,0.9528205128205128,0.984620861516554,0.9640000000000001,,,0.9743104307582771
+Stepglm[backward]+NaiveBayes,Stepglm[backward],NaiveBayes,0.9053846153846155,0.6830188679245283,0.9605555555555556,,,0.821787211740042
+Stepglm[backward]+glmBoost,Stepglm[backward],glmBoost,0.961025641025641,0.9425418298326808,0.9545555555555556,,,0.9485486926941182
+Stepglm[forward]+RF,Stepglm[forward],RF,0.9297435897435897,0.9467426130295479,0.9684444444444444,,,0.9575935287369961
+Stepglm[forward]+GBM,Stepglm[forward],GBM,0.9187179487179488,0.8745105019579922,0.9536666666666667,,,0.9140885843123294
+Stepglm[forward]+LDA,Stepglm[forward],LDA,0.8994871794871795,0.9265930936276255,0.9424444444444445,,,0.934518769036035
+Stepglm[forward]+Ridge,Stepglm[forward],Ridge,0.9338461538461539,0.9793520825916697,0.961111111111111,,,0.9702315968513904
+Stepglm[forward]+NaiveBayes,Stepglm[forward],NaiveBayes,0.8828205128205129,0.6622641509433962,0.95,,,0.8061320754716981
+Stepglm[forward]+glmBoost,Stepglm[forward],glmBoost,0.9337179487179488,0.8847988608045568,0.9542222222222223,,,0.9195105415133895

@@ -1,0 +1,24 @@
+# large / regenerable inputs — fetched by scripts/fetch_data.sh, never committed
+data/
+*.pkl
+*.tar
+*.h5
+*.mtx*
+TCGA_*_HiSeqV2.gz
+*_series_matrix.txt.gz
+*_RAW.tar
+
+# runtime artefacts
+logs/
+__pycache__/
+*.pyc
+.venv/
+results/dock/
+*.zip
+
+# user-specific config (keep the template committed)
+config.json
+
+# OS / editor
+.DS_Store
+Thumbs.db

@@ -1,0 +1,39 @@
+{
+ "generated_utc": "2026-11-30T05:12:22.098954Z",
+ "python": "3.12.11",
+ "platform": "Linux-6.6.95.bck.4-rc5-amd64-x86_64-with-glibc2.35",
+ "seed": 42,
+ "package_versions": {
+  "numpy": "2.5.5",
+  "pandas": "2.3.3",
+  "scipy": "1.17.1",
+  "sklearn": "1.9.1",
+  "scanpy": "1.12.6",
+  "anndata": "0.13.4",
+  "pycombat": "0.20",
+  "statsmodels": "0.15.0",
+  "shap": "0.54.1",
+  "matplotlib": "3.11.0",
+  "vina": "1.2.7",
+  "meeko": "0.8.0",
+  "rdkit": "2026.09.2",
+  "lifelines": "0.30.3",
+  "scikit_survival": "MISSING"
+ },
+ "input_sha256_16": {
+  "merged_expr.pkl": null,
+  "merged_samples.json": "1dbbe02e56b6113f",
+  "candidates_82.csv": "4ba83450b20cfb20",
+  "paper_candidates_transcribed.txt": "9e7e06fe16d4bee2",
+  "deg_significant.csv": "924fd35728453685",
+  "best_model.json": "f6d9295bada10638",
+  "LM22.txt": "8b1b4bb21fffcb10",
+  "bap_3d.sdf": "08a6f5a88897e5f1",
+  "chembl_human_targets.json": "99efdd6cd8bbd0e9",
+  "swiss_genes.txt": "9cc5fe1fba5805ad",
+  "TCGA_ESCA_HiSeqV2.gz": "97dd75dd170f6e73",
+  "ESCA_survival.txt": "98549fe581ee47ea",
+  "GSE196756_RAW.tar": "3ec45383fd816e55"
+ },
+ "config_sha256_16": null
+}
