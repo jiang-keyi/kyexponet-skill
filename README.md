@@ -50,6 +50,20 @@ Then just tell the agent "use the exponet skill to reproduce / run a new directi
 注意 / Note: 自带 `results/` 为已复现产物兼作跳过标记；改 `config.json` 后 `run_all.sh` 因配置指纹不符会自动全重跑，同配置想重跑用 `FORCE=1`。
 Shipped `results/` double as skip-markers; changing `config.json` auto-forces a full rerun (config-fingerprint mismatch); use `FORCE=1` to rerun with the same config.
 
+### 自助安装提示词 / Self-install prompt
+
+平台若没有内置"从 GitHub 安装 skill"，把下面整段（或 SKILL.md §0.1 的双语版）复制给对方的 agent，让它自己装：
+If the platform has no built-in "install skill from GitHub", paste this to the other agent so it installs itself:
+
+```text
+你是安装代理。请把 https://github.com/jiang-keyi/exponet 安装为本机可用 skill：
+1) 判定 skill 目录（豆包 .user_skills/；Claude Code ~/.claude/skills/；TRAE .trae/skills/；OpenClaw 其 skills 目录；未知用 ~/.agent/skills/ 并告知）。
+2) git clone 到 <skills>/exponet；无 git/网络受限则下载 Release 的 exponet-skill.zip 或 exponet-skill-lite.zip 解压到该目录。
+3) 读 SKILL.md；pip install -r requirements.txt；python scripts/selftest.py 全 PASS。
+4) 跑流程：bash scripts/fetch_data.sh && bash scripts/run_all.sh；换方向先 cp config_template.json config.json。
+5) 报告安装路径与自检结果；不要改动仓库其它文件。
+```
+
 ## 快速开始 / Quickstart
 
 ```bash
